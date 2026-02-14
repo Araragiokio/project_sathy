@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Smart Project Teammate Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Using a placeholder for icons to avoid external dependencies failure if internet is restricted, but FontAwesome is standard. Using text chars or SVGs is safer for pure vanilla without CDN issues. I will use simple UTF-8 icons or SVGs if needed, but text is strictly requested "no frameworks". I'll use simple text/emoji or CSS shapes for icons to be safe and clear. -->
+</head>
+
+<body>
+
+    <!-- 1. Top Navbar -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            SmartFinder
+        </div>
+        <div class="nav-right">
+            <a href="list-project.html" class="btn btn-primary"
+                style="padding: 6px 16px; font-size: 14px; margin-right: 8px;">+ List
+                Project</a>
+            <div id="theme-toggle" class="nav-icon" title="Toggle Dark Mode">🌙</div>
+            <div class="nav-icon" title="Notifications">🔔</div>
+            <a href="profile.html" class="nav-icon" title="Profile">👤</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="home-layout">
+
+            <!-- LEFT COLUMN: Profile Section -->
+            <aside class="profile-section">
+                <div class="card profile-card">
+                    <div class="profile-img-placeholder"></div>
+                    <h3>Aditya Gupta</h3>
+                    <p style="color: var(--text-muted); font-size: 14px;">CS Undergraduate • 3rd Year</p>
+
+                    <div style="margin: 16px 0; text-align: left;">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">UI/UX</span>
+                    </div>
+
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <span>Projects</span>
+                            <span class="stat-value">12</span>
+                        </div>
+                        <div class="stat-item">
+                            <span>Views</span>
+                            <span class="stat-value">345</span>
+                        </div>
+                    </div>
+
+                    <div
+                        style="margin-top: 16px; border-top: 1px solid var(--border-color); padding-top: 16px; text-align: left;">
+                        <p style="font-size: 13px; font-weight: 600; color: var(--text-muted); margin-bottom: 8px;">
+                            RECENT PROJECTS</p>
+                        <ul style="font-size: 14px; padding-left: 0;">
+                            <li style="margin-bottom: 6px;"><a href="#">• AI Chatbot</a></li>
+                            <li style="margin-bottom: 6px;"><a href="#">• E-commerce App</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- MIDDLE COLUMN: Main Content -->
+            <main>
+                <!-- 2. Search Bar -->
+                <div class="search-section">
+                    <div class="search-bar">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" placeholder="Search projects or skills...">
+                    </div>
+                </div>
+
+                <!-- 4. Listed Projects Section -->
+                <h4 style="margin-bottom: 16px; color: var(--text-muted);">Recommended for you</h4>
+
+                <!-- Project Card 1 -->
+                <div class="card project-card">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <h3>AI-Powered Study Assistant</h3>
+                        <span style="font-size: 12px; color: var(--text-muted);">2h ago</span>
+                    </div>
+                    <p class="project-desc">Building a study assistant using OpenAI API that helps students summarize
+                        notes and generate quizzes. looking for a frontend developer.</p>
+
+                    <div class="project-roles">
+                        <span class="role-badge">Frontend Dev</span>
+                        <span class="role-badge">React</span>
+                        <span class="role-badge">API Integration</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <button class="btn btn-primary apply-btn">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="card project-card">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <h3>Blockchain Voting System</h3>
+                        <span style="font-size: 12px; color: var(--text-muted);">5h ago</span>
+                    </div>
+                    <p class="project-desc">Secure voting system using Ethereum smart contracts. Need someone with
+                        Solidity experience and a UI designer.</p>
+
+                    <div class="project-roles">
+                        <span class="role-badge">Solidity</span>
+                        <span class="role-badge">Web3.js</span>
+                        <span class="role-badge">Designer</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <button class="btn btn-primary apply-btn">Apply Now</button>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="card project-card">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <h3>Campus Event Manager</h3>
+                        <span style="font-size: 12px; color: var(--text-muted);">1d ago</span>
+                    </div>
+                    <p class="project-desc">A mobile-first web app to track all campus events. We need a backend
+                        developer comfortable with Firebase.</p>
+
+                    <div class="project-roles">
+                        <span class="role-badge">Firebase</span>
+                        <span class="role-badge">Backend</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <button class="btn btn-primary apply-btn">Apply Now</button>
+                    </div>
+                </div>
+
+            </main>
+
+            <!-- RIGHT COLUMN: Chat Section -->
+            <aside class="chat-section">
+                <!-- 5. Chat Section -->
+                <div class="card chat-box">
+                    <div class="chat-icon">💬</div>
+                    <h4>Team Chat</h4>
+                    <p style="font-size: 13px; margin: 8px 0;">Connect with your teammates here.</p>
+                    <div style="width: 100%; margin-top: 16px;">
+                        <input type="text" class="input-field chat-placeholder-input"
+                            placeholder="Ask your doubts here..." style="font-size: 13px;">
+                    </div>
+                </div>
+
+                <div class="card" style="text-align: center; padding: 16px;">
+                    <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">Have a project idea?</p>
+                    <!-- 6. List Project Button (Also in Navbar, but requested here effectively via flow) -->
+                    <a href="list-project.html" class="btn btn-primary btn-block">List Project</a>
+                </div>
+            </aside>
+
+        </div>
+    </div>
+
+    <!-- Supabase Client -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Project | Smart Project Teammate Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="index.html" style="text-decoration: none; color: inherit;">SmartFinder</a>
+        </div>
+        <div class="nav-right">
+            <a href="index.html" class="nav-icon" title="Home">🏠</a>
+            <div id="theme-toggle" class="nav-icon" title="Toggle Dark Mode">🌙</div>
+            <div class="nav-icon" title="Profile">👤</div>
+        </div>
+    </nav>
+
+    <div class="container form-container">
+        <div class="card">
+            <div class="form-header">
+                <h2>List a New Project</h2>
+                <p style="color: var(--text-muted);">Find the perfect teammates for your idea</p>
+            </div>
+
+            <form id="list-project-form">
+                <div class="input-group">
+                    <label for="p-title">Project Title</label>
+                    <input type="text" id="p-title" class="input-field" placeholder="e.g. AI Study Buddy" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="p-desc">Project Description</label>
+                    <textarea id="p-desc" class="input-field" rows="5"
+                        placeholder="Describe your project, technology stack, and what you are building..." required
+                        style="resize: vertical;"></textarea>
+                </div>
+
+                <div class="row" style="display: flex; gap: 20px;">
+                    <div class="input-group" style="flex: 1;">
+                        <label for="p-size">Team Size Needed</label>
+                        <select id="p-size" class="input-field" required>
+                            <option value="1">1 Member</option>
+                            <option value="2">2 Members</option>
+                            <option value="3">3 Members</option>
+                            <option value="4">4+ Members</option>
+                        </select>
+                    </div>
+                    <div class="input-group" style="flex: 1;">
+                        <label for="p-type">Project Type</label>
+                        <select id="p-type" class="input-field">
+                            <option>Hackathon</option>
+                            <option>Semester Project</option>
+                            <option>Personal Portfolio</option>
+                            <option>Research</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Required Skills (Comma separated)</label>
+                    <input type="text" class="input-field" placeholder="e.g. React, Python, Figma">
+                </div>
+
+                <div class="form-actions">
+                    <a href="index.html" class="btn btn-secondary">Cancel</a>
+                    <button type="submit" class="btn btn-primary">List Project</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Supabase Client -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Smart Project Teammate Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="index.html" style="text-decoration: none; color: inherit;">SmartFinder</a>
+        </div>
+        <div class="nav-right">
+            <a href="index.html" class="nav-icon" title="Home">🏠</a>
+            <div id="theme-toggle" class="nav-icon" title="Toggle Dark Mode">🌙</div>
+            <div class="nav-icon" style="background: var(--text-main); color: var(--card-bg);" title="Profile">👤</div>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 800px; margin-top: 32px;">
+
+        <!-- Header Card -->
+        <div class="card" style="text-align: center; padding-bottom: 32px;">
+            <!-- Cover Photo Simulation -->
+            <div
+                style="height: 120px; background: linear-gradient(to right, #0073b1, #00a0dc); border-radius: 8px 8px 0 0; margin: -24px -24px 0 -24px;">
+            </div>
+
+            <!-- Profile Pic -->
+            <div
+                style="width: 120px; height: 120px; background: white; border-radius: 50%; margin: -60px auto 16px; padding: 4px; box-shadow: var(--shadow-md);">
+                <div style="width: 100%; height: 100%; background: #e0e0e0; border-radius: 50%;"></div>
+            </div>
+
+            <h2 style="margin-bottom: 4px;">Aditya Gupta</h2>
+            <p style="color: var(--text-muted); font-size: 16px;">Computer Science Student at XYZ University</p>
+            <p style="color: var(--text-muted); font-size: 14px; margin-top: 4px;">📍 Mumbai, India</p>
+
+            <div style="margin-top: 24px;">
+                <button class="btn btn-primary">Edit Profile</button>
+                <button class="btn btn-secondary" style="margin-left: 12px;">Share Profile</button>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div class="card">
+            <h3 style="margin-bottom: 16px;">About</h3>
+            <p style="color: var(--text-main); line-height: 1.6;">
+                Passionate frontend developer with experience in React and Node.js. love building clean, user-friendly
+                interfaces. Currently looking for teammates for a hackathon project involving AI and Web3.
+            </p>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="card">
+            <h3 style="margin-bottom: 16px;">Skills</h3>
+            <div>
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">React.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Python</span>
+                <span class="tag">Git</span>
+            </div>
+        </div>
+
+        <!-- Projects Section -->
+        <div class="card">
+            <h3 style="margin-bottom: 16px;">Projects</h3>
+
+            <div style="border-bottom: 1px solid var(--border-color); padding-bottom: 16px; margin-bottom: 16px;">
+                <div style="display: flex; justify-content: space-between;">
+                    <h4 style="font-size: 16px;">AI Chatbot</h4>
+                    <span style="font-size: 12px; color: var(--text-muted);">2024 - Present</span>
+                </div>
+                <p style="font-size: 14px; color: var(--text-muted); margin-top: 4px;">Developed a chatbot using OpenAI
+                    API to assist students with queries.</p>
+            </div>
+
+            <div>
+                <div style="display: flex; justify-content: space-between;">
+                    <h4 style="font-size: 16px;">E-commerce Platform</h4>
+                    <span style="font-size: 12px; color: var(--text-muted);">2023 - 2024</span>
+                </div>
+                <p style="font-size: 14px; color: var(--text-muted); margin-top: 4px;">Built a full-stack e-commerce
+                    site with MERN stack.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Supabase Client -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
